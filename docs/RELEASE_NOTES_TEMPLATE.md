@@ -28,6 +28,11 @@
 - **Known limitations:** [open bugs supported by evidence]
 
 ### Credits and download
+For the standalone Physics Beta, build from the exact committed source using
+`python tools/package_physics_beta.py <new-zip-path>`. The builder includes the
+project licence and notices and validates the package member set; this does not
+replace asset-rights clearance, gameplay acceptance or release authorization.
+
 - **License/third-party rights:** [confirmed]
 - **Contributors:** [confirmed credits]
 - **Release ZIP:** [published GitHub Release link]
